@@ -1,0 +1,30 @@
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: rgb(249, 244, 244);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  color: white;
+}
+
+#container {
+  background-color: rgba(173, 214, 203, 0.15);
+  padding: 40px;
+  width: 350px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+button{
+    border:none;
+    background-color: rgb(210, 226, 226);
+    font-size: 16px;
+    color: white;
+    border-radius: 10px;
+}
+h2 {
+  margin-bottom: 20px;
+}
